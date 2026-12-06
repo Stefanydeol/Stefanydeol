@@ -1,6 +1,6 @@
 ### Olá! 🤩💜
 #### Eu me chamo Stefany 😎
-#### Tenho 23 anos 👽
+#### Tenho 27 anos 👽
 #### Sou graduanda em Sistemas de Informação pela Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) 📚
 
 <div align="center">
